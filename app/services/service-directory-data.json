@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/administrative-task-delegation",
+        "title": "Administrative Task Delegation Support",
+        "image": "/service-photos/administrative-task-delegation.webp"
+      },
+      {
+        "path": "/services/best-practices-for-admin-support",
+        "title": "Best Practices for Admin Support",
+        "image": "/service-photos/best-practices-for-admin-support.webp"
+      },
+      {
+        "path": "/services/executive-administration",
+        "title": "Executive administration",
+        "image": "/refresh-20261112/8872202.webp"
+      },
+      {
+        "path": "/services/measuring-admin-support-effectiveness",
+        "title": "Measuring Admin Support Effectiveness",
+        "image": "/service-photos/measuring-admin-support-effectiveness.webp"
+      },
+      {
+        "path": "/services/meeting-coordination",
+        "title": "Meeting coordination",
+        "image": "/refresh-20261112/35730227.webp"
+      },
+      {
+        "path": "/services/project-administration",
+        "title": "Project administration",
+        "image": "/refresh-20261112/6937819.webp"
+      },
+      {
+        "path": "/services/admin-cost-reduction",
+        "title": "Remote Administrative Cost Reduction",
+        "image": "/service-photos/admin-cost-reduction.webp"
+      },
+      {
+        "path": "/services/travel-coordination",
+        "title": "Travel coordination",
+        "image": "/refresh-20261112/8297442.webp"
+      },
+      {
+        "path": "/services/vendor-administration",
+        "title": "Vendor administration",
+        "image": "/refresh-20261112/7658401.webp"
+      },
+      {
+        "path": "/services/file-sharing-collaboration",
+        "title": "Virtual File Sharing and Collaboration",
+        "image": "/service-photos/file-sharing-collaboration.webp"
+      }
+    ]
+  },
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/remote-administrative-staffing-benefits",
+        "title": "Benefits of Remote Administrative Staffing",
+        "image": "/service-photos/remote-administrative-staffing-benefits.webp"
+      },
+      {
+        "path": "/services/admin-training-programs",
+        "title": "Remote Administrative Training Programs",
+        "image": "/service-photos/admin-training-programs.webp"
+      },
+      {
+        "path": "/services/remote-team-handoff-processes",
+        "title": "Remote Team Handoff Process Management",
+        "image": "/service-photos/remote-team-handoff-processes.webp"
+      },
+      {
+        "path": "/services/virtual-onboarding-support",
+        "title": "Virtual Onboarding Assistance",
+        "image": "/service-photos/virtual-onboarding-support.webp"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/records-administration",
+        "title": "Records administration",
+        "image": "/refresh-20261112/7888760.webp"
+      },
+      {
+        "path": "/services/compliance-administration",
+        "title": "Remote Compliance Administration",
+        "image": "/service-photos/compliance-administration.webp"
+      },
+      {
+        "path": "/services/virtual-time-tracking",
+        "title": "Virtual Time Tracking Solutions",
+        "image": "/service-photos/virtual-time-tracking.webp"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/customer-administration",
+        "title": "Customer administration",
+        "image": "/refresh-20261112/8511933.webp"
+      },
+      {
+        "path": "/services/inbox-workflow-support",
+        "title": "Inbox workflow support",
+        "image": "/refresh-20261112/8204360.webp"
+      },
+      {
+        "path": "/services/virtual-assistant-client-reviews",
+        "title": "Virtual Assistant Client Feedback",
+        "image": "/service-photos/virtual-assistant-client-reviews.webp"
+      }
+    ]
+  },
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/virtual-event-planning",
+        "title": "Virtual Event Planning Support",
+        "image": "/service-photos/virtual-event-planning.webp"
+      }
+    ]
+  },
+  {
+    "name": "Systems & delivery",
+    "items": [
+      {
+        "path": "/services/workflow-automation-admin",
+        "title": "Remote Administrative Workflow Automation",
+        "image": "/service-photos/workflow-automation-admin.webp"
+      }
+    ]
+  }
+]
