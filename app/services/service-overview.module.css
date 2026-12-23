@@ -29,9 +29,9 @@
 .heroImage { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); display: block; }
 .actions { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
 .button, .secondary, .closingButton { display: inline-flex; gap: 12px; align-items: center; justify-content: center; min-height: 48px; padding: 12px 20px; font-size: .95rem; font-weight: 650; border-radius: var(--button-radius); border: 1px solid var(--accent); transition: background .2s, color .2s, transform .2s; }
-.button { background: var(--accent); color: #fff; }
-.secondary { color: var(--accent); background: transparent; }
-.button:hover, .secondary:hover { background: var(--deep); border-color: var(--deep); color: #fff; }
+.page .button { background: var(--accent); color: #fff; }
+.page .secondary { color: var(--accent); background: transparent; }
+.page .button:hover, .page .secondary:hover { background: var(--deep); border-color: var(--deep); color: #fff; }
 .directory { padding-block: 35px 68px; border-top: 1px solid var(--line); scroll-margin-top: 110px; }
 .sectionHeader { max-width: 66ch; }
 .sectionHeader p { margin-top: 12px; color: var(--muted); }
@@ -79,7 +79,7 @@
 .closingLayout { display: grid; grid-template-columns: 1fr auto; gap: 45px; align-items: center; }
 .closing h2 { color: #fff; }
 .closing p { margin-top: 12px; color: #fff; max-width: 64ch; }
-.closingButton { background: #fff; color: var(--deep); border-color: #fff; }
+.page .closingButton { background: #fff; color: var(--deep); border-color: #fff; }
 .closingButton:hover { background: var(--soft); transform: translateY(-2px); }
 .closingButton:focus-visible { outline-color: #fff !important; }
 @media (max-width: 1000px) {
