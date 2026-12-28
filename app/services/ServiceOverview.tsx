@@ -8,7 +8,7 @@ type TextPanel = { title: string; body: string };
 type ServiceOverviewProps = {
   heading: string;
   intro: string;
-  hero: { src: string; alt: string; width: number; height: number };
+  hero: { src: string; srcSet: string; alt: string; width: number; height: number };
   directoryTitle: string;
   directoryIntro: string;
   scopeTitle: string;
@@ -42,7 +42,9 @@ export default function ServiceOverview({ heading, intro, hero, directoryTitle,
             <Link className={styles.secondary} href="/contact-us">Contact us <span aria-hidden="true">↗</span></Link>
           </div>
         </div>
-        <Image className={styles.heroImage} src={hero.src} alt={hero.alt} width={hero.width} height={hero.height} preload sizes="(max-width: 850px) calc(100vw - 40px), 44vw" />
+        <img className={styles.heroImage} src={hero.src} alt={hero.alt} width={hero.width} height={hero.height}
+            srcSet={hero.srcSet} sizes="(max-width: 850px) calc(100vw - 36px), (max-width: 1280px) 43vw, 540px"
+            loading="eager" decoding="async" fetchPriority="high" />
       </section>
 
       <section id="service-directory" className={`${styles.wrap} ${styles.directory}`} aria-labelledby="directory-heading" data-service-directory="complete">
