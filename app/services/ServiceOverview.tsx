@@ -1,5 +1,3 @@
-import Image from 'next/image';
-import Link from 'next/link';
 import type { ReactNode } from 'react';
 import directory from './optimized-directory.json';
 import styles from './service-overview.module.css';
@@ -39,7 +37,7 @@ export default function ServiceOverview({ heading, intro, hero, directoryTitle,
           <p>{intro}</p>
           <div className={styles.actions}>
             <a className={styles.button} href="#service-directory">Explore services <span aria-hidden="true">↓</span></a>
-            <Link className={styles.secondary} href="/contact-us">Contact us <span aria-hidden="true">↗</span></Link>
+            <a className={styles.secondary} href="/contact-us">Contact us <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <img className={styles.heroImage} src={hero.src} alt={hero.alt} width={hero.width} height={hero.height}
@@ -65,11 +63,11 @@ export default function ServiceOverview({ heading, intro, hero, directoryTitle,
             <ul className={styles.cards}>
               {group.items.map(service => (
                 <li key={service.path}>
-                  <Link href={service.path} className={styles.serviceCard}>
-                    <span className={styles.thumbnail}><Image src={service.image} alt="" width={192} height={128} sizes="96px" /></span>
+                  <a href={service.path} className={styles.serviceCard}>
+                    <span className={styles.thumbnail}><img src={service.image} alt="" width={192} height={128} loading="lazy" decoding="async" /></span>
                     <span className={styles.cardCopy}><strong>{service.title}</strong><span>{service.description}</span></span>
                     <span className={styles.arrow} aria-hidden="true">→</span>
-                  </Link>
+                  </a>
                 </li>
               ))}
             </ul>
@@ -120,5 +118,5 @@ export default function ServiceOverview({ heading, intro, hero, directoryTitle,
 }
 
 export function ServiceClosing({ title, body, ctaId }: TextPanel & { ctaId?: string }) {
-  return <section className={styles.closing}><div className={`${styles.wrap} ${styles.closingLayout}`}><div><h2>{title}</h2><p>{body}</p></div><Link id={ctaId} className={styles.closingButton} href="/contact-us">Book a free consultation <span aria-hidden="true">↗</span></Link></div></section>;
+  return <section className={styles.closing}><div className={`${styles.wrap} ${styles.closingLayout}`}><div><h2>{title}</h2><p>{body}</p></div><a id={ctaId} className={styles.closingButton} href="/contact-us">Book a free consultation <span aria-hidden="true">↗</span></a></div></section>;
 }

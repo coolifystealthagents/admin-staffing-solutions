@@ -5,61 +5,61 @@
       {
         "path": "/services/administrative-task-delegation",
         "title": "Administrative Task Delegation Support",
-        "image": "/service-photos/administrative-task-delegation.webp",
+        "image": "/service-overview/thumbnails-v2/administrative-task-delegation.webp",
         "description": "The work includes task assignment frameworks and tracking, performance monitoring and reporting."
       },
       {
         "path": "/services/best-practices-for-admin-support",
         "title": "Best Practices for Admin Support",
-        "image": "/service-photos/best-practices-for-admin-support.webp",
+        "image": "/service-overview/thumbnails-v2/best-practices-for-admin-support.webp",
         "description": "The work includes guidelines for effective administrative support, strategies to optimize administrative workflows."
       },
       {
         "path": "/services/executive-administration",
         "title": "Executive administration",
-        "image": "/refresh-20261112/8872202.webp",
+        "image": "/service-overview/thumbnails-v2/executive-administration.webp",
         "description": "Create structure around calendars, communication, and priorities."
       },
       {
         "path": "/services/measuring-admin-support-effectiveness",
         "title": "Measuring Admin Support Effectiveness",
-        "image": "/service-photos/measuring-admin-support-effectiveness.webp",
+        "image": "/service-overview/thumbnails-v2/measuring-admin-support-effectiveness.webp",
         "description": "The work includes admin support performance metrics dashboard, detailed effectiveness evaluation report."
       },
       {
         "path": "/services/meeting-coordination",
         "title": "Meeting coordination",
-        "image": "/refresh-20261112/35730227.webp",
+        "image": "/service-overview/thumbnails-v2/meeting-coordination.webp",
         "description": "Handle logistics, preparation, and documented follow through."
       },
       {
         "path": "/services/project-administration",
         "title": "Project administration",
-        "image": "/refresh-20261112/6937819.webp",
+        "image": "/service-overview/thumbnails-v2/project-administration.webp",
         "description": "Keep milestones, owners, and status records visible."
       },
       {
         "path": "/services/admin-cost-reduction",
         "title": "Remote Administrative Cost Reduction",
-        "image": "/service-photos/admin-cost-reduction.webp",
+        "image": "/service-overview/thumbnails-v2/admin-cost-reduction.webp",
         "description": "The work includes analysis of current administrative costs, implementation of remote staffing solutions to reduce expenses."
       },
       {
         "path": "/services/travel-coordination",
         "title": "Travel coordination",
-        "image": "/refresh-20261112/8297442.webp",
+        "image": "/service-overview/thumbnails-v2/travel-coordination.webp",
         "description": "Keep business travel plans, confirmations, and itinerary changes organized for your team."
       },
       {
         "path": "/services/vendor-administration",
         "title": "Vendor administration",
-        "image": "/refresh-20261112/7658401.webp",
+        "image": "/service-overview/thumbnails-v2/vendor-administration.webp",
         "description": "Keep vendor records, onboarding checklists, and routine follow-ups in one reviewable place."
       },
       {
         "path": "/services/file-sharing-collaboration",
         "title": "Virtual File Sharing and Collaboration",
-        "image": "/service-photos/file-sharing-collaboration.webp",
+        "image": "/service-overview/thumbnails-v2/file-sharing-collaboration.webp",
         "description": "The work includes setup of secure virtual file sharing platforms, management of document access and permissions."
       }
     ]
@@ -70,25 +70,25 @@
       {
         "path": "/services/remote-administrative-staffing-benefits",
         "title": "Benefits of Remote Administrative Staffing",
-        "image": "/service-photos/remote-administrative-staffing-benefits.webp",
+        "image": "/service-overview/thumbnails-v2/remote-administrative-staffing-benefits.webp",
         "description": "The work includes detailed overview of remote administrative staffing benefits, case studies demonstrating cost and efficiency improvements."
       },
       {
         "path": "/services/admin-training-programs",
         "title": "Remote Administrative Training Programs",
-        "image": "/service-photos/admin-training-programs.webp",
+        "image": "/service-overview/thumbnails-v2/admin-training-programs.webp",
         "description": "The work includes developing customized training modules for remote admins and conducting virtual training sessions and workshops."
       },
       {
         "path": "/services/remote-team-handoff-processes",
         "title": "Remote Team Handoff Process Management",
-        "image": "/service-photos/remote-team-handoff-processes.webp",
+        "image": "/service-overview/thumbnails-v2/remote-team-handoff-processes.webp",
         "description": "The work includes detailed remote team handoff checklist, training session for outgoing and incoming teams."
       },
       {
         "path": "/services/virtual-onboarding-support",
         "title": "Virtual Onboarding Assistance",
-        "image": "/service-photos/virtual-onboarding-support.webp",
+        "image": "/service-overview/thumbnails-v2/virtual-onboarding-support.webp",
         "description": "The work includes coordinating and schedule onboarding sessions and managing digital documentation and compliance forms."
       }
     ]
@@ -99,19 +99,19 @@
       {
         "path": "/services/records-administration",
         "title": "Records administration",
-        "image": "/refresh-20261112/7888760.webp",
+        "image": "/service-overview/thumbnails-v2/records-administration.webp",
         "description": "Maintain accurate, accessible operational records."
       },
       {
         "path": "/services/compliance-administration",
         "title": "Remote Compliance Administration",
-        "image": "/service-photos/compliance-administration.webp",
+        "image": "/service-overview/thumbnails-v2/compliance-administration.webp",
         "description": "The work includes monitoring and update compliance documentation and checking adherence to relevant regulations and policies."
       },
       {
         "path": "/services/virtual-time-tracking",
         "title": "Virtual Time Tracking Solutions",
-        "image": "/service-photos/virtual-time-tracking.webp",
+        "image": "/service-overview/thumbnails-v2/virtual-time-tracking.webp",
         "description": "The work includes implementing virtual time tracking tools and generating detailed work hour reports."
       }
     ]
@@ -122,19 +122,19 @@
       {
         "path": "/services/customer-administration",
         "title": "Customer administration",
-        "image": "/refresh-20261112/8511933.webp",
+        "image": "/service-overview/thumbnails-v2/customer-administration.webp",
         "description": "Support routine account and service records with clear escalation."
       },
       {
         "path": "/services/inbox-workflow-support",
         "title": "Inbox workflow support",
-        "image": "/refresh-20261112/8204360.webp",
+        "image": "/service-overview/thumbnails-v2/inbox-workflow-support.webp",
         "description": "Organize approved message queues and next actions."
       },
       {
         "path": "/services/virtual-assistant-client-reviews",
         "title": "Virtual Assistant Client Feedback",
-        "image": "/service-photos/virtual-assistant-client-reviews.webp",
+        "image": "/service-overview/thumbnails-v2/virtual-assistant-client-reviews.webp",
         "description": "The work includes client feedback collection framework, analysis report on client satisfaction trends."
       }
     ]
@@ -145,7 +145,7 @@
       {
         "path": "/services/virtual-event-planning",
         "title": "Virtual Event Planning Support",
-        "image": "/service-photos/virtual-event-planning.webp",
+        "image": "/service-overview/thumbnails-v2/virtual-event-planning.webp",
         "description": "The work includes coordinating event schedules and participant communications and managing virtual event platforms and technical support."
       }
     ]
@@ -156,7 +156,7 @@
       {
         "path": "/services/workflow-automation-admin",
         "title": "Remote Administrative Workflow Automation",
-        "image": "/service-photos/workflow-automation-admin.webp",
+        "image": "/service-overview/thumbnails-v2/workflow-automation-admin.webp",
         "description": "The work includes assessment of current administrative workflows, design and implementation of automation solutions."
       }
     ]

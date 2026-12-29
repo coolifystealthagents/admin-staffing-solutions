@@ -10,7 +10,7 @@ export default function AdminServiceOverview() {
       scopeTitle="Give routine work a dependable owner."
       scopeIntro="Start with the recurring friction in your day. Establish a clear finish line and a named reviewer so requests can move through your existing systems."
       faqIntro="Consider the workload, tools and review process before committing to a role."
-      hero={{"src": "/refresh-20261112/7693733-20261114.webp", "alt": "Two colleagues reviewing an office document", "width": 1800, "height": 1200, "srcSet": "/refresh-20261112/7693733-20261114-640.webp 640w, /refresh-20261112/7693733-20261114-800.webp 800w, /refresh-20261112/7693733-20261114-1000.webp 1000w, /refresh-20261112/7693733-20261114.webp 1800w"}}
+      hero={{"src": "/refresh-20261112/7693733-20261114-800.webp", "alt": "Two colleagues reviewing an office document", "width": 1800, "height": 1200, "srcSet": "/refresh-20261112/7693733-20261114-640.webp 640w, /refresh-20261112/7693733-20261114-800.webp 800w, /refresh-20261112/7693733-20261114-1000.webp 1000w, /refresh-20261112/7693733-20261114.webp 1800w"}}
       scope={[
     { title: "Day-to-day coordination", body: "Organize calendars, inboxes, meeting notes, travel arrangements and routine vendor follow-ups around your team’s priorities." },
     { title: "Records and handoffs", body: "Maintain approved files, trackers, request queues and status updates. Agree on where each task is recorded and what a completed handoff includes." },
