@@ -1,0 +1,36 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/ai-email-triage.before.md",
+  "before_sha256": "96b14088dbdbd3dbd7154c7e1c07a7fb456950dfaa72beaa97f53390329b4a0b",
+  "audit_path": "publishing/humanizer/ai-email-triage.audit.md",
+  "reviewed_path": "publishing/humanizer/ai-email-triage.reviewed.md",
+  "final_sha256": "8ccb532480d51ee4508f8478a17df5d2c13fd926c63b0799feb7d6b5bed9f9e6",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "AI Email Triage",
+    "Understanding AI Email Triage",
+    "Benefits of Using AI for Inbox Management",
+    "How AI Prioritizes and Filters Emails",
+    "Popular AI Tools for Email Triage",
+    "Best Practices for Implementing AI Email Triage",
+    "Common questions answered",
+    "What is AI email triage?",
+    "Can AI miss important emails?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true,
+  "metrics": {
+    "words": 1797,
+    "sentences": 181,
+    "average_sentence_words": 9.93,
+    "estimated_grade": 3.82,
+    "long_sentences": 0
+  }
+}
