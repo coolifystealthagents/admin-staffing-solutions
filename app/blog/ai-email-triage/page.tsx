@@ -8,7 +8,7 @@ const SLUG = 'ai-email-triage';
 const TITLE = 'AI Email Triage';
 const DESCRIPTION =
   'Learn how AI can transform inbox management by automating email triage, improving prioritization, and reducing manual effort.';
-const PUBLISHED = '2026-12-29';
+const PUBLISHED = '2026-12-30';
 const THUMBNAIL = '/thumbnails/december-29/adminstaffingsolutions-ai-email-triage.webp';
 const CANONICAL = 'https://adminstaffingsolutions.com/blog/ai-email-triage';
 
@@ -315,7 +315,7 @@ export default function AIEmailTriagePage() {
             <p className="ast-lede">{DESCRIPTION}</p>
             <p className="ast-meta">
               Admin Staffing Solutions Editorial Team · Published{' '}
-              <time dateTime={PUBLISHED}>December 29, 2026</time> · 9 min read
+              <time dateTime={PUBLISHED}>December 30, 2026</time> · 9 min read
             </p>
           </div>
           <figure className="ast-hero-media">
